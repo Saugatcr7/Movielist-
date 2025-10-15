@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="MovieList.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:MovieList.Views"
+    Title="MovieList">
+
+    <TabBar>
+
+        <!-- Add Movie Tab -->
+        <Tab Title="Add Movie">
+            <Tab.Icon>
+                <FontImageSource Glyph="➕" Size="30" Color="#0078D7" />
+            </Tab.Icon>
+            <ShellContent
+                Title="Add Movie"
+                ContentTemplate="{DataTemplate local:AddPage}"
+                Route="AddPage" />
+        </Tab>
+
+        <!-- List Movies Tab -->
+        <Tab Title="List Movies">
+            <Tab.Icon>
+                <FontImageSource Glyph="🔍" Size="30" Color="#0078D7" />
+            </Tab.Icon>
+            <ShellContent
+                Title="List Movies"
+                ContentTemplate="{DataTemplate local:FindPage}"
+                Route="FindPage" />
+        </Tab>
+
+    </TabBar>
+    
+</Shell>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MovieList.Views.AddPage">
+    <ContentPage.Content>
+        <ScrollView>
+            <VerticalStackLayout Padding="20" Spacing="25">
+
+                <Label Text="Add a New Movie"
+                       FontSize="28"
+                       FontAttributes="Bold"
+                       HorizontalOptions="Center"
+                       TextColor="#333333"/>
+
+                <!-- Movie Name Entry -->
+                <Entry Placeholder="Movie Name"
+                       HeightRequest="50"
+                       BackgroundColor="White"
+                       TextColor="#333"
+                       PlaceholderColor="#999"
+                       HorizontalOptions="FillAndExpand"
+                       Margin="0,0,0,10"
+                       x:Name="txtTitle"
+                />
+
+                <!-- Movie Rating Entry -->
+                <Entry Placeholder="Rating (1-10)"
+                       HeightRequest="50"
+                       BackgroundColor="White"
+                       TextColor="#333"
+                       PlaceholderColor="#999"
+                       HorizontalOptions="FillAndExpand"
+                       Margin="0,0,0,10"
+                       x:Name="txtRating"
+                       Keyboard="Numeric"/>
+
+                <!-- Add Movie Button -->
+                <Button Text="Add Movie"
+                        BackgroundColor="#0078D7"
+                        TextColor="White"
+                        FontAttributes="Bold"
+                        CornerRadius="12"
+                        HeightRequest="50"
+                        Shadow="0,4,6,#888"
+                        HorizontalOptions="FillAndExpand"
+                        Clicked="Add_OnClicked"
+                />
+
+            </VerticalStackLayout>
+        </ScrollView>
+    </ContentPage.Content>
+</ContentPage>
